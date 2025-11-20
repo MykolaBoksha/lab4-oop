@@ -1,0 +1,14 @@
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\obj\Debug\net8.0\lab4 oop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\obj\Debug\net8.0\lab4 oop.AssemblyInfoInputs.cache
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\obj\Debug\net8.0\lab4 oop.AssemblyInfo.cs
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\obj\Debug\net8.0\lab4 oop.csproj.CoreCompileInputs.cache
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\bin\Debug\net8.0\lab4 oop.exe
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\bin\Debug\net8.0\lab4 oop.deps.json
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\bin\Debug\net8.0\lab4 oop.runtimeconfig.json
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\bin\Debug\net8.0\lab4 oop.dll
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\bin\Debug\net8.0\lab4 oop.pdb
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\obj\Debug\net8.0\lab4 oop.dll
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\obj\Debug\net8.0\refint\lab4 oop.dll
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\obj\Debug\net8.0\lab4 oop.pdb
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\obj\Debug\net8.0\lab4 oop.genruntimeconfig.cache
+C:\Users\kolia\Рабочий стол\labs oop\lab4 oop\lab4 oop\obj\Debug\net8.0\ref\lab4 oop.dll
